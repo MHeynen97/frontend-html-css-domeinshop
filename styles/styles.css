@@ -10,13 +10,21 @@ Table of Contents:
         3.5 Footer
 ////////////////////////////////////////////////////////////////////////*/
 
-
-
 /*////////////////////////
-    1. Global Styles
+    1. Global Styles grijs #899CA0 en donkergroen #1C2B32 lettertype = Poppins
 ////////////////////////*/
 
+body{
+    font-family: 'Poppins', sans-serif;
+    color: #1C2B32;
+    text-align: left;
+    width: 1000px;
+}
 
+h2{
+    text-align: center;
+    padding: 20px;
+}
 
 /*////////////////////////
     2. Typography
@@ -32,14 +40,47 @@ Table of Contents:
 
 /*///////////// 3.1 Header /////////////*/
 
+header{
+    text-align: center;
+    background-image: url("/assets/images/mountains.jpg");
 
+}
+
+.CheckDomainTextbox{
+    padding: 50px;
+}
+input{
+    padding:15px;
+    margin-right: -5px;
+    border-radius:30px 0px 0px 30px;
+}
+#check{
+    background-color: #1c2b32;
+    padding:15px;
+    border-radius:0px 30px 30px 0px;
+    color: white;
+}
+
+.title{
+    font-size: 52px;
+}
 
 /*///////////// 3.2 Testimonial /////////////*/
-
+blockquote{
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow:2px 2px 2px 3px rgba(0, 0, 0, 0.15);
+}
 
 
 /*///////////// 3.3 Support /////////////*/
 
+button{
+    background-color: #1c2b32;
+    padding:15px;
+    border-radius:30px 30px 30px 30px;
+    color: white;
+}
 
 
 /*///////////// 3.4 Faq /////////////*/
@@ -47,3 +88,9 @@ Table of Contents:
 
 
 /*///////////// 3.5 Footer /////////////*/
+
+footer{
+    background-color:#1c2b32;
+    color: white;
+    text-align: center;
+}
