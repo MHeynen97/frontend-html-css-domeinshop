@@ -18,7 +18,7 @@ body{
     font-family: 'Poppins', sans-serif;
     color: #1C2B32;
     text-align: left;
-    width: 1000px;
+    width: 100%;
 }
 
 h2{
@@ -26,6 +26,10 @@ h2{
     padding: 20px;
 }
 
+main{
+    width: 1000px;
+    padding-left: 18%;
+}
 /*////////////////////////
     2. Typography
 ////////////////////////*/
@@ -43,7 +47,11 @@ h2{
 header{
     text-align: center;
     background-image: url("/assets/images/mountains.jpg");
-
+    box-sizing: border-box;
+    height: 700px;
+}
+.header{
+    padding-top: 10%;
 }
 
 .CheckDomainTextbox{
@@ -81,8 +89,12 @@ button{
     border-radius:30px 30px 30px 30px;
     color: white;
 }
-
-
+img{
+    border-radius: 15px 15px 15px 15px;
+}
+#callcenter{
+    width: 1000px;
+}
 /*///////////// 3.4 Faq /////////////*/
 
 
@@ -93,4 +105,6 @@ footer{
     background-color:#1c2b32;
     color: white;
     text-align: center;
+    width: 100%;
+    height: 100px;
 }
